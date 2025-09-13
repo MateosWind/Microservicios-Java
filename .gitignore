@@ -1,0 +1,40 @@
+# Build
+target/
+build/
+out/
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.nb-gradle/
+nbbuild/
+dist/
+nbdist/
+.settings/
+.sts4-cache/
+
+# Eclipse / STS
+.metadata/
+.project
+.classpath
+.factorypath
+.springBeans
+
+# SO
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Config locales y sensibles
+**/src/main/resources/application.properties
+**/src/main/resources/application-*.properties
+!**/src/main/resources/application-example.properties
+
+# Maven Wrapper
+.mvn/wrapper/maven-wrapper.jar
